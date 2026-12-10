@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@uya_maa | Emelda Ngombe — Content Creator & UGC Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-soft: #F2ECE4;
+      --text: #1E1B18;
+      --text-muted: #665E57;
+      --accent: #B86B4B;
+      --accent-dark: #945136;
+      --border: #E6DDD3;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --shadow: 0 10px 30px rgba(30, 27, 24, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      line-height: 1.15;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .brand-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--text);
+      color: #FFF;
+    }
+    .btn-primary:hover { background: var(--accent); }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--text);
+      color: var(--text);
+    }
+    .btn-outline:hover {
+      background: var(--text);
+      color: #FFF;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-bottom: 20px;
+    }
+
+    .pill-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2E8B57;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 5vw, 4.1rem);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .social-row {
+      display: flex;
+      gap: 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .social-row a {
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .social-row a:hover { border-color: var(--accent); color: var(--accent); }
+
+    .hero-card {
+      position: relative;
+      background: var(--surface);
+      padding: 14px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-img-wrap {
+      aspect-ratio: 4 / 5;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--surface-soft);
+    }
+
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 28px;
+      left: 28px;
+      right: 28px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      padding: 14px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Stats Strip */
+    .stats-section {
+      padding: 20px 0 64px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .stat-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Section Headers */
+    section { padding: 64px 0; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      max-width: 480px;
+      font-size: 0.95rem;
+    }
+
+    /* Filter Pills */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: 0.2s;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--text);
+      color: #FFF;
+      border-color: var(--text);
+    }
+
+    /* Video Portfolio Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .video-card:hover { transform: translateY(-4px); }
+
+    .video-thumb {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      background: #1E1B18;
+      overflow: hidden;
+    }
+
+    .video-thumb img, .video-thumb video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .video-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.68) 0%, transparent 45%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px;
+      color: #FFF;
+    }
+
+    .video-tag {
+      align-self: flex-start;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(6px);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+    }
+
+    .play-circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+    }
+
+    .video-meta h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .video-meta span {
+      font-size: 0.8rem;
+      opacity: 0.88;
+    }
+
+    /* Services & Audience Split */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+
+    .card-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+
+    .card-box h3 {
+      font-size: 1.75rem;
+      margin-bottom: 16px;
+    }
+
+    .service-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .service-item {
+      padding: 14px 16px;
+      background: var(--bg);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+    }
+
+    .service-item strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .service-item span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Audience Bars */
+    .bar-group { margin-bottom: 18px; }
+    .bar-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .bar-track {
+      height: 8px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+    }
+
+    /* Collaborations Strip */
+    .collab-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .collab-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .collab-card .tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+    }
+
+    .collab-card h4 {
+      font-size: 1.05rem;
+      margin: 6px 0 8px;
+    }
+
+    .collab-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact Section */
+    .contact-box {
+      background: var(--text);
+      color: #FFF;
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .contact-box h2 {
+      font-size: clamp(2rem, 3.5vw, 2.9rem);
+      margin-bottom: 14px;
+    }
+
+    .contact-box p {
+      color: #D5CEC7;
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.08);
+      color: #FFF;
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .contact-form option { color: var(--text); }
+    .contact-form input::placeholder,
+    .contact-form textarea::placeholder { color: #B8AFA6; }
+
+    /* Modal */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 18, 16, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 20px;
+    }
+
+    .modal.open { display: flex; }
+
+    .modal-content {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 16px;
+      background: var(--surface-soft);
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .embed-frame {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      max-height: 62vh;
+      background: #111;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFF;
+    }
+
+    .embed-frame iframe, .embed-frame video {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .two-col, .contact-box { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .video-grid, .collab-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 560px) {
+      .video-grid, .collab-grid { grid-template-columns: 1fr; }
+      .contact-box { padding: 28px 20px; }
+    }
+
+    @media print {
+      header, .filters, .contact-form, .modal { display: none !important; }
+      body { background: #FFF; }
+      section { padding: 24px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand-logo">@uya_maa</a>
+      <nav class="nav-links">
+        <a href="#work">Portfolio</a>
+        <a href="#audience">Audience</a>
+        <a href="#services">Services</a>
+        <a href="#collaborations">Past Work</a>
+        <a href="#contact" class="btn btn-primary" style="padding: 9px 18px;">Work With Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill">
+          <span class="pill-dot"></span>
+          Open for Q1 2027 Brand Campaigns & UGC
+        </div>
+        <h1>Authentic lifestyle, skincare & everyday storytelling.</h1>
+        <p>
+          Hi, I’m <strong>Emelda Ngombe (@uya_maa)</strong>—a South African lifestyle and beauty content creator based in Polokwane. I craft relatable, natural "show, don't tell" reels, honest skincare routines, and aesthetic lifestyle vlogs that connect with everyday audiences.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">Watch Featured Reels</a>
+          <a href="#contact" class="btn btn-outline">Request Rate Card</a>
+        </div>
+        <div class="social-row">
+          <a href="https://www.instagram.com/uya_maa" target="_blank" rel="noopener">Instagram • 2.35K+</a>
+          <a href="https://www.tiktok.com/@uya_maa" target="_blank" rel="noopener">TikTok • 1.4K+</a>
+          <a href="mailto:ngombeemelda@gmail.com">ngombeemelda@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-img-wrap">
+          <!-- Replace src with your own portrait file e.g. ./assets/emelda-portrait.jpg -->
+          <img src="assets/headshot.jpeg" alt="Emelda Ngombe (@uya_maa)" />
+        </div>
+        <div class="hero-badge">
+          <div>
+            <strong style="display:block; font-size:0.95rem;">Emelda Ujama Ngombe</strong>
+            <span style="font-size:0.8rem; color:var(--text-muted);">Polokwane & Gauteng, South Africa</span>
+          </div>
+          <span style="font-size:0.78rem; font-weight:700; color:var(--accent);">UGC & Creator</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <div class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">3,750+</div>
+        <div class="stat-label">Combined Community</div>
+        <div class="stat-sub">Instagram & TikTok</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">2,350+</div>
+        <div class="stat-label">Instagram Followers</div>
+        <div class="stat-sub">High story & reel saves</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">1,400+</div>
+        <div class="stat-label">TikTok Followers</div>
+        <div class="stat-sub">Daily vlogs & GRWM series</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">9:16</div>
+        <div class="stat-label">Vertical First</div>
+        <div class="stat-sub">Organic & Paid Ad Ready</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Portfolio Videos -->
+  <section id="work">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Featured Videos</h2>
+          <p>Click any reel to preview. Replace the links inside the script at the bottom with your own TikTok, Instagram, or MP4 files.</p>
+        </div>
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="skincare">Skincare & Hair</button>
+          <button class="filter-btn" data-filter="lifestyle">Lifestyle & Vlogs</button>
+          <button class="filter-btn" data-filter="reviews">Reviews & Dining</button>
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid"></div>
+    </div>
+  </section>
+
+  <!-- Services & Audience -->
+  <section id="audience">
+    <div class="container two-col">
+      <div class="card-box" id="services">
+        <h3>Services & Deliverables</h3>
+        <ul class="service-list">
+          <li class="service-item">
+            <strong>Sponsored TikTok / Instagram Reel</strong>
+            <span>Authentic 30–60s vertical storytelling, product integration, hook testing, and cross-posting.</span>
+          </li>
+          <li class="service-item">
+            <strong>Dedicated UGC Video (No Posting Required)</strong>
+            <span>Raw + edited 9:16 vertical video delivered for your brand's paid social ads or organic channels.</span>
+          </li>
+          <li class="service-item">
+            <strong>Story Cutdowns & Link-in-Bio Placement</strong>
+            <span>3–5 frame interactive story sequence with direct product tag and 7-day bio link feature.</span>
+          </li>
+          <li class="service-item">
+            <strong>Aesthetic Product Photography</strong>
+            <span>Natural-light lifestyle and texture shots tailored for e-commerce and social feeds.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card-box">
+        <h3>Audience Snapshot</h3>
+        <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:22px;">
+          An engaged South African Gen-Z and young millennial audience interested in practical skincare, hair maintenance, student-to-young-professional life, and local travel.
+        </p>
+
+        <div class="bar-group">
+          <div class="bar-label"><span>Women</span><span>84%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:84%;"></div></div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar-label"><span>Ages 18 – 24</span><span>62%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:62%;"></div></div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar-label"><span>Ages 25 – 34</span><span>29%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:29%;"></div></div>
+        </div>
+
+        <div class="bar-group">
+          <div class="bar-label"><span>South Africa (Gauteng & Limpopo)</span><span>91%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:91%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Past Collaborations / Series -->
+  <section id="collaborations">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Campaigns & Content Series</h2>
+          <p>Highlights from recent brand partnerships, gifted reviews, and flagship creator series.</p>
+        </div>
+      </div>
+
+      <div class="collab-grid">
+        <div class="collab-card">
+          <span class="tag">Flagship Series</span>
+          <h4>31 Days of Dezemba with @uya_maa</h4>
+          <p>Daily December lifestyle, beauty prep, and travel vlog series driving consistent daily profile visits and story engagement.</p>
+        </div>
+        <div class="collab-card">
+          <span class="tag">Skincare & Haircare</span>
+          <h4>Minimalist Routine & Braid Care</h4>
+          <p>Honest, routine-led product integration featuring accessible South African skincare and scalp-care staples.</p>
+        </div>
+        <div class="collab-card">
+          <span class="tag">Hospitality & Lifestyle</span>
+          <h4>Weekend Getaway & Dining Reviews</h4>
+          <p>Two-part mini-vlog storytelling showcasing accommodation, dining experiences, and candid first impressions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h2>Let’s create something your audience actually trusts.</h2>
+          <p>
+            Looking for a creator for your next product launch, gifted seeding campaign, or paid UGC brief? Send over your campaign details or request my current rate card.
+          </p>
+          <p style="font-size:0.9rem; color:#FFF;">
+            Direct Email: <strong>ujama.ngombe@gmail.com</strong><br />
+            Instagram & TikTok: <strong>@uya_maa</strong>
+          </p>
+          <button type="button" class="btn btn-outline" style="border-color:#FFF; color:#FFF;" onclick="window.print()">
+            Save / Print Media Kit (PDF)
+          </button>
+        </div>
+
+        <form class="contact-form" id="inquiryForm">
+          <input type="text" id="brandName" placeholder="Your Name / Brand Name" required />
+          <input type="email" id="brandEmail" placeholder="Work Email" required />
+          <select id="campaignType">
+            <option value="Sponsored Reel / TikTok">Sponsored Reel / TikTok</option>
+            <option value="UGC Video Package">UGC Video Package</option>
+            <option value="Gifted PR / Seeding">Gifted PR / Seeding</option>
+            <option value="Event / Hospitality Invite">Event / Hospitality Invite</option>
+          </select>
+          <textarea id="campaignBrief" rows="4" placeholder="Tell me about your product, timeline, and deliverables..." required></textarea>
+          <button type="submit" class="btn btn-primary" style="background:var(--accent); border:none;">Send Campaign Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Emelda Ngombe (@uya_maa) • Polokwane, South Africa
+    </div>
+  </footer>
+
+  <!-- Video Preview Modal -->
+  <div class="modal" id="videoModal">
+    <div class="modal-content">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">✕</button>
+      <h3 id="modalTitle" style="font-family:'Plus Jakarta Sans',sans-serif; font-size:1.05rem; padding-right:28px;">Video Preview</h3>
+      <p id="modalSub" style="font-size:0.82rem; color:var(--text-muted); margin-top:2px;"></p>
+      <div class="embed-frame" id="embedContainer"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. CUSTOMIZE YOUR VIDEOS HERE
+    // Replace 'thumbnail' with your own image path (e.g., './assets/thumb1.jpg')
+    // Set 'type' to 'mp4', 'tiktok', or 'instagram' and paste your link in 'src'
+    // =========================================================================
+    const portfolioVideos = [
+      {
+        title: "Minimalist Evening Skincare Routine",
+        category: "skincare",
+        tag: "Skincare & Beauty",
+        views: "13.2K views • High Saves",
+        thumbnail: "thumbnails/skinpic.jpeg",
+        type: "mp4",
+        src: "videos/skincare.mp4"     
+      },
+      {
+        title: "31 Days of Dezemba: Nail Reset & Self-Care Vlog",
+        category: "lifestyle",
+        tag: "Lifestyle & Vlogs",
+        views: " GRWM",
+        thumbnail: "thumbnails/nails.jpeg",
+        type: "mp4",
+          src: "videos/nailM.mp4"     
+      },
+      {
+        title: "Hair & Scalp Care Routine for Natural Hair",
+        category: "skincare",
+        tag: "Hair Care",
+        views: "3.1k views • Tutorial",
+        thumbnail: "thumbnails/hair.jpeg",
+        type: "mp4",
+         src: "videos/afro.mp4" 
+      },
+      {
+        title: "Zororo Lodge Weekend Getaway Vlog",
+        category: "reviews",
+        tag: "Travel & Dining",
+        views: "32.2k views • 2-Part Series",
+    thumbnail: "thumbnails/zororo.jpeg",
+        type: "mp4",
+        src: "videos/zoro.mp4"
+      },
+      {
+        title: "A Day in My Life Vlog",
+        category: "lifestyle",
+        tag: "Lifestyle & Vlogs",
+        views: "2.1K views • Mini Vlog",
+          thumbnail: "thumbnails/vlog.jpeg",
+         type: "mp4",
+        src: "videos/uni.mp4"
+      },
+      {
+        title: "Haul & Honest Product Review",
+        category: "reviews",
+        tag: "Product Review",
+        views: "1.1K views • Organic UGC",
+         thumbnail: "thumbnails/review.jpeg",
+         type: "mp4",
+        src: "videos/haul.mp4"
+      }
+    ];
+
+    const grid = document.getElementById("videoGrid");
+    const modal = document.getElementById("videoModal");
+    const embedContainer = document.getElementById("embedContainer");
+
+    function renderVideos(filter = "all") {
+      grid.innerHTML = "";
+      const filtered = filter === "all"
+        ? portfolioVideos
+        : portfolioVideos.filter(v => v.category === filter);
+
+      filtered.forEach((video) => {
+        const card = document.createElement("div");
+        card.className = "video-card";
+        card.innerHTML = `
+          <div class="video-thumb">
+            <img src="${video.thumbnail}" alt="${video.title}" loading="lazy" />
+            <div class="play-circle">▶</div>
+            <div class="video-overlay">
+              <span class="video-tag">${video.tag}</span>
+              <div class="video-meta">
+                <h3>${video.title}</h3>
+                <span>${video.views}</span>
+              </div>
+            </div>
+          </div>
+        `;
+        card.addEventListener("click", () => openVideoModal(video));
+        grid.appendChild(card);
+      });
+    }
+
+    function openVideoModal(video) {
+      document.getElementById("modalTitle").textContent = video.title;
+      document.getElementById("modalSub").textContent = `${video.tag} • ${video.views}`;
+      embedContainer.innerHTML = "";
+
+      if (!video.src) {
+        embedContainer.innerHTML = `
+          <div style="padding:24px; text-align:center; font-size:0.9rem; color:#DDD;">
+            <p style="margin-bottom:10px;"><strong>No video link added yet.</strong></p>
+            <p style="font-size:0.82rem; color:#AAA;">
+              Open <code>index.html</code>, find <code>portfolioVideos</code>, and paste your TikTok URL, Instagram Reel URL, or <code>.mp4</code> path into <code>src</code>.
+            </p>
+          </div>
+        `;
+      } else if (video.type === "mp4") {
+        embedContainer.innerHTML = `<video src="${video.src}" controls autoplay playsinline></video>`;
+      } else if (video.type === "tiktok") {
+        const match = video.src.match(/video\/(\d+)/);
+        const videoId = match ? match[1] : "";
+        embedContainer.innerHTML = videoId
+          ? `<iframe src="https://www.tiktok.com/player/v1/${videoId}?autoplay=1" allow="fullscreen"></iframe>`
+          : `<p style="padding:20px;">Invalid TikTok URL. Use format: https://www.tiktok.com/@username/video/123456789</p>`;
+      } else if (video.type === "instagram") {
+        const cleanUrl = video.src.split("?")[0].replace(/\/$/, "");
+        embedContainer.innerHTML = `<iframe src="${cleanUrl}/embed" allow="fullscreen"></iframe>`;
+      }
+
+      modal.classList.add("open");
+    }
+
+    document.getElementById("closeModal").addEventListener("click", () => {
+      modal.classList.remove("open");
+      embedContainer.innerHTML = "";
+    });
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) {
+        modal.classList.remove("open");
+        embedContainer.innerHTML = "";
+      }
+    });
+
+    // Category filter buttons
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderVideos(btn.dataset.filter);
+      });
+    });
+
+    // Mailto fallback form handler (works natively on GitHub Pages without a backend)
+    document.getElementById("inquiryForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const brand = document.getElementById("brandName").value;
+      const email = document.getElementById("brandEmail").value;
+      const type = document.getElementById("campaignType").value;
+      const brief = document.getElementById("campaignBrief").value;
+
+      const subject = encodeURIComponent(`Brand Collaboration Inquiry: ${brand} (${type})`);
+      const body = encodeURIComponent(`Brand/Name: ${brand}\nReply Email: ${email}\nDeliverable: ${type}\n\nBrief:\n${brief}`);
+      window.location.href = `mailto:ngombeemelda@gmail.com?subject=${subject}&body=${body}`;
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderVideos();
+  </script>
+</body>
+</html>
